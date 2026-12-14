@@ -14,8 +14,6 @@ Education
 * **Ph.D. in AI & data science for fuel cells**, CEA-LITEN / Université Grenoble Alpes, Grenoble, France — *since October 2025*
   * Deep learning to optimize the structure and architecture of gas diffusion layers (GDL) in PEM fuel cells
 * **M.Sc. in Artificial Intelligence and Advanced Control for Energy**, Université de Perpignan Via Domitia, France — *2023–2025*
-* **State Engineering Degree in Industrial Engineering**, Faculty of Science and Technology (FSTT), Tangier, Morocco — *2020–2024*
-* **International Baccalaureate in Physics–Chemistry** (French option), Nador, Morocco — *2020*
 
 Research and professional experience
 ======
