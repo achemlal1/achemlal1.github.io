@@ -18,13 +18,14 @@ Research interests
 - AI-driven design and optimization of porous microstructures
 - PEM fuel cells and gas diffusion layers
 - Machine learning and data science for porous media
+- Reinforcement learning and physics-informed neural networks
 - 3D convolutional neural networks and image-based property prediction
 - Pore-scale simulation and representative elementary volume (REV) analysis
 - X-ray computed tomography of fibrous materials
 
 Tools
 ------
-Python · PyTorch · NumPy / SciPy · 3D image processing · LaTeX / TikZ · Git
+Python (PyTorch, TensorFlow, scikit-learn, NumPy, Pandas) · MATLAB/Simulink · 3D image processing · LaTeX / TikZ · Git
 
 <!-- À décommenter une fois le résumé accepté :
 News
