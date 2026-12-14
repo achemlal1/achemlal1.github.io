@@ -12,12 +12,13 @@ redirect_from:
 Education
 ======
 * Ph.D. candidate, Université Grenoble Alpes / CEA-LITEN, Grenoble, France <!-- TODO: ajouter l'année de soutenance prévue -->
-  * Thesis topic: machine learning and pore-scale simulation of transport in gas diffusion layers of PEM fuel cells
+  * Thesis topic: AI & data science for fuel cells — deep learning to optimize the structure and architecture of gas diffusion layers (GDL) in PEM fuel cells
 <!-- TODO: * M.Sc. in ..., Université ..., 20XX -->
 
 Research experience
 ======
 * PhD research, CEA-LITEN, Grenoble <!-- TODO: ajouter les dates (20XX – present) -->
+  * Deep learning for GDL design optimization
   * 3D CNN surrogate models for anisotropic transport properties (permeability, diffusivity, electrical conductivity)
   * Pore-scale simulations, REV analysis, validation on X-ray tomography
 

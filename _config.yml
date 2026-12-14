@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "ACHEMLAL Boutayna"
 title_separator          : "-"
 name                     : &name "ACHEMLAL Boutayna"
-description              : &description "PhD candidate — machine learning for porous media and PEM fuel cells"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "PhD candidate in AI & data science for PEM fuel cells — deep learning for gas diffusion layer design"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://achemlal1.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "ACHEMLAL Boutayna"
   pronouns         : # example: "she/her"  
-  bio              : "PhD candidate — 3D deep learning for transport in fibrous porous media"
+  bio              : "PhD candidate in AI & data science for fuel cells — deep learning to optimize gas diffusion layers"
   location         : "Grenoble, France"
   employer         : "Université Grenoble Alpes · CEA-LITEN"
   uri              : # URL
@@ -42,7 +42,7 @@ author:
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/profile/Boutayna-Achemlal"
   scopus           : # URL
   zotero           : # URL
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # TODO: identifiant LinkedIn (partie après linkedin.com/in/)
+  linkedin         : "achemlal-boutayna"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
